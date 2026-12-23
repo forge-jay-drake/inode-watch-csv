@@ -1,0 +1,1 @@
+Reads mount points from stdin, collects disk inode usage, and streams line-buffered sorted CSV rows for quick threshold checks.
